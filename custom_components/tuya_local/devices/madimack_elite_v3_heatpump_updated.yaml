@@ -143,6 +143,23 @@ entities:
             value: C
   - entity: sensor
     category: diagnostic
+    translation_key: inlet_temperature
+    class: temperature
+    dps:
+      - id: 117
+        name: sensor
+        type: integer
+        class: measurement
+      - id: 106
+        name: unit
+        type: string
+        mapping:
+          - dps_val: f
+            value: F
+          - dps_val: c
+            value: C
+  - entity: sensor
+    category: diagnostic
     name: Return air temperature
     class: temperature
     dps:
